@@ -473,10 +473,10 @@
             <div class="project-item">
                 <div class="project-title-row">
                     <span class="project-title"><a href="https://github.com/AnishAirsang/host-inspector" target="_blank" rel="noopener noreferrer">host-inspector</a></span>
-                    <span class="project-status">v2.2 &bull; Active</span>
+                    <span class="project-status">v2.3 &bull; Active</span>
                 </div>
                 <p class="project-desc">
-                    A modular C++ command-line tool for Linux host diagnostics. Extracts 1m, 5m, and 15m system load from <code>/proc/loadavg</code>, samples <code>/proc/stat</code> clock ticks across a 200ms delta to calculate instantaneous CPU utilization percentage, and parses memory metrics from <code>/proc/meminfo</code>. Built with strict CMake warning targets and RAII stream handling.
+                    A modular C++ command-line tool for Linux host diagnostics. Extracts 1m, 5m, and 15m system load from <code>/proc/loadavg</code>, samples <code>/proc/stat</code> clock ticks across a 200ms delta to calculate instantaneous CPU utilization percentage, parses memory metrics from <code>/proc/meminfo</code>, and computes system uptime duration from <code>/proc/uptime</code>. Built with strict CMake warning targets and RAII stream handling.
                 </p>
                 <div class="tag-list">
                     <span class="tag">C++17</span>
@@ -488,16 +488,20 @@
                 <!-- Interactive Sample Terminal Output -->
                 <pre class="interactive-output" id="host-inspector-out">$ ./build/host_inspector
 =======================================
-     Linux Host Inspector (v2.2)       
+     Linux Host Inspector (v2.3)       
 =======================================
 [+] CPU Metrics:
-    Usage     : 14.8 %
-    Load avg  : 1.52 / 1.6 / 1.33
+    Usage     : 10.3896 %
+    Load avg  : 0.41 / 1.19 / 1.27
 
 [+] RAM / Memory Usage:
-    Total     : 6.99786 GB
-    Available : 2.38596 GB
-    Used      : 65.9044 %</pre>
+    Total     : 6.99787 GB
+    Available : 2.71944 GB
+    Used      : 61.139 %
+
+[+] System Uptime:
+Total seconds: 75178.4s
+Formatted: 0d 20h 52m 58s</pre>
             </div>
 
             <!-- NodeWatch -->
