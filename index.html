@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anish Airsang | Systems & Platform Engineering</title>
-    <meta name="description" content="Anish Airsang - Computer Science Undergraduate at Alliance University focused on systems programming, Linux internals, and C++.">
+    <title>Anish Airsang | Computer Science Undergraduate</title>
+    <meta name="description" content="Anish Airsang - First-year Computer Science undergraduate at Alliance University learning C++, Java, Linux internals, and systems fundamentals.">
     <style>
         :root {
             --bg: #ffffff;
@@ -354,9 +354,10 @@
         }
 
         .skill-name {
-            width: 130px;
+            width: 140px;
             font-weight: 500;
             color: var(--text-secondary);
+            padding-right: 12px;
         }
 
         .skill-items {
@@ -421,6 +422,44 @@
             visibility: visible;
             opacity: 1;
         }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            body {
+                padding: 32px 16px 64px;
+            }
+
+            h1 {
+                font-size: 1.75rem;
+            }
+
+            .project-title-row,
+            .info-header {
+                flex-direction: column;
+                gap: 2px;
+            }
+
+            .skills-table td {
+                display: block;
+                padding: 4px 0;
+            }
+
+            .skills-table tr {
+                display: block;
+                padding: 10px 0;
+            }
+
+            .skill-name {
+                width: auto;
+                padding-right: 0;
+                font-size: 0.85rem;
+            }
+
+            footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
     </style>
 </head>
 <body>
@@ -440,7 +479,7 @@
             <div class="subtitle">Computer Science Undergraduate &bull; Bengaluru, India</div>
 
             <p class="bio-lead">
-                I am an undergraduate studying Computer Science and Engineering at Alliance University. My work focuses on low-level systems programming in Modern C++, Linux kernel interfaces, and cloud platform infrastructure.
+                I am a first-year Computer Science and Engineering undergraduate at Alliance University. I am currently building my foundations in C++, Java, Linux internals, and data structures through small command-line projects and technical writing.
             </p>
 
             <div class="actions-row">
@@ -485,13 +524,13 @@
                     <span class="project-status">v2.3 &bull; Active</span>
                 </div>
                 <p class="project-desc">
-                    A modular C++ command-line tool for Linux host diagnostics. Extracts 1m, 5m, and 15m system load from <code>/proc/loadavg</code>, samples <code>/proc/stat</code> clock ticks across a 200ms delta to calculate instantaneous CPU utilization percentage, parses memory metrics from <code>/proc/meminfo</code>, and computes system uptime duration from <code>/proc/uptime</code>. Built with strict CMake warning targets and RAII stream handling.
+                    A modular C++17 command-line tool for Linux host diagnostics. Extracts 1m, 5m, and 15m system load averages from <code>/proc/loadavg</code>, samples <code>/proc/stat</code> clock ticks across a 200ms delta to calculate CPU utilization percentage, parses memory metrics from <code>/proc/meminfo</code>, and computes system uptime from <code>/proc/uptime</code>. Built with CMake (<code>-Wall -Wextra</code>), RAII file stream handling, and CodeQL CI.
                 </p>
                 <div class="tag-list">
                     <span class="tag">C++17</span>
-                    <span class="tag">Linux procfs</span>
+                    <span class="tag">Linux /proc</span>
                     <span class="tag">CMake</span>
-                    <span class="tag">POSIX</span>
+                    <span class="tag">GitHub Actions</span>
                     <button class="interactive-link" onclick="toggleOutput('host-inspector-out')">[+] Sample Output</button>
                 </div>
                 <!-- Interactive Sample Terminal Output -->
@@ -511,23 +550,6 @@
 [+] System Uptime:
 Total seconds: 75178.4s
 Formatted: 0d 20h 52m 58s</pre>
-            </div>
-
-            <!-- NodeWatch -->
-            <div class="project-item">
-                <div class="project-title-row">
-                    <span class="project-title">NodeWatch</span>
-                    <span class="project-status">In Development</span>
-                </div>
-                <p class="project-desc">
-                    A standalone Linux telemetry monitoring daemon written in C++. Designed to continuously collect kernel resource counters and expose machine health metrics over an embedded HTTP endpoint formatted for Prometheus scraper ingestion.
-                </p>
-                <div class="tag-list">
-                    <span class="tag">C++17</span>
-                    <span class="tag">Prometheus Format</span>
-                    <span class="tag">Linux Daemon</span>
-                    <span class="tag">systemd</span>
-                </div>
             </div>
 
             <!-- dayfinder -->
@@ -555,19 +577,19 @@ Formatted: 0d 20h 52m 58s</pre>
             <table class="skills-table">
                 <tr>
                     <td class="skill-name">Languages</td>
-                    <td class="skill-items">C++ (C++17), Python, Bash, Go (fundamentals)</td>
+                    <td class="skill-items">C++ (C++17), Java, Python, Bash, Go (learning)</td>
                 </tr>
                 <tr>
                     <td class="skill-name">Systems & OS</td>
-                    <td class="skill-items">Linux (Ubuntu/Debian), <code>procfs</code> virtual filesystem, POSIX system calls, memory management</td>
+                    <td class="skill-items">Linux (Ubuntu/Debian), <code>/proc</code> virtual filesystem, RAII file I/O</td>
                 </tr>
                 <tr>
                     <td class="skill-name">Developer Tools</td>
-                    <td class="skill-items">CMake, GCC/Clang, Git, GitHub Actions, GDB, Valgrind</td>
+                    <td class="skill-items">Git, GitHub, GitHub Actions (CodeQL), CMake, GCC/Clang, GDB</td>
                 </tr>
                 <tr>
-                    <td class="skill-name">Infrastructure</td>
-                    <td class="skill-items">Prometheus exposition format, systemd daemon management, OCI containers</td>
+                    <td class="skill-name">Cloud (Basics)</td>
+                    <td class="skill-items">Google Cloud Platform (Cloud Functions)</td>
                 </tr>
             </table>
         </section>
@@ -584,7 +606,7 @@ Formatted: 0d 20h 52m 58s</pre>
                 </div>
                 <div class="info-subtitle">Bachelor of Technology (B.Tech) in Computer Science and Engineering</div>
                 <div class="info-desc">
-                    Bengaluru, Karnataka &bull; Core focus on systems programming, operating system primitives, and data structures.
+                    Bengaluru, Karnataka &bull; First-year undergraduate focusing on C++, Java, Linux fundamentals, and data structures.
                 </div>
             </div>
         </section>
@@ -609,7 +631,7 @@ Formatted: 0d 20h 52m 58s</pre>
                     <span class="info-date">2021 - Present</span>
                 </div>
                 <div class="info-desc">
-                    Authored and independently published three fantasy novels (including <em>Mythical Lands</em> and <em>World of Griffins</em>) with 75+ copies distributed. Developed disciplined long-form writing and self-editing habits.
+                    Authored and independently published three fantasy novels (<em>World of Griffins</em>, <em>Mythical Lands</em>, and <em>Mythical Realms: The Complete Saga</em>) with 75+ copies sold across Amazon and Notion Press. Developed disciplined long-form writing and self-editing habits.
                 </div>
             </div>
         </section>
