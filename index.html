@@ -100,6 +100,23 @@ Formatted: 0d 20h 52m 58s</pre>
 
                 <article class="project">
                     <div class="project-top">
+                        <a class="project-name" href="https://github.com/AnishAirsang/pingcheck" target="_blank" rel="noopener noreferrer">pingcheck</a>
+                        <span class="project-status">v0.1 &middot; Active</span>
+                    </div>
+                    <p class="project-summary">Lightweight Go CLI tool that checks HTTP endpoint availability, status codes, and response latency.</p>
+                    <p class="project-problem">
+                        Uses a custom <code>http.Client</code> with a 3-second timeout to prevent hanging requests, early-return error handling for DNS/connection failures, and <code>defer resp.Body.Close()</code> to avoid leaking sockets. Planned next: concurrent checks with goroutines and <code>sync.WaitGroup</code>.
+                    </p>
+                    <div class="project-meta">
+                        <span class="project-tech">Go &middot; net/http &middot; CLI</span>
+                        <div class="project-links">
+                            <a href="https://github.com/AnishAirsang/pingcheck" target="_blank" rel="noopener noreferrer">Source &rarr;</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="project-top">
                         <a class="project-name" href="https://github.com/AnishAirsang/dayfinder" target="_blank" rel="noopener noreferrer">dayfinder</a>
                         <span class="project-status">Completed</span>
                     </div>
