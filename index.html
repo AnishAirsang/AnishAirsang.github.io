@@ -3,231 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anish Airsang</title>
-    <meta name="description" content="Anish Airsang - First-year Computer Science undergraduate at Alliance University learning C++, Java, Linux internals, and systems fundamentals.">
-    <style>
-        :root {
-            --bg: #ffffff;
-            --text: #111111;
-            --muted: #555555;
-            --border: #dddddd;
-            --link: #0b57d0;
-            --code-bg: #f4f4f4;
-        }
-
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --bg: #111111;
-                --text: #e8e8e8;
-                --muted: #a0a0a0;
-                --border: #2e2e2e;
-                --link: #7ab3ff;
-                --code-bg: #1e1e1e;
-            }
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            font-size: 15px;
-            line-height: 1.65;
-            color: var(--text);
-            background: var(--bg);
-            max-width: 640px;
-            margin: 0 auto;
-            padding: 48px 20px 72px;
-        }
-
-        a {
-            color: var(--link);
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        h1 {
-            font-size: 1.6rem;
-            font-weight: 700;
-            margin: 0 0 4px;
-            letter-spacing: -0.02em;
-        }
-
-        .subtitle {
-            color: var(--muted);
-            font-size: 0.92rem;
-            margin: 0 0 16px;
-        }
-
-        p {
-            margin: 0 0 14px;
-        }
-
-        .links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 6px 14px;
-            font-size: 0.92rem;
-            margin: 18px 0 0;
-        }
-
-        section {
-            margin-top: 38px;
-        }
-
-        h2 {
-            font-size: 1rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            color: var(--muted);
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 6px;
-            margin: 0 0 18px;
-        }
-
-        .item {
-            margin-bottom: 22px;
-        }
-
-        .item-head {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-
-        .item-title {
-            font-weight: 600;
-        }
-
-        .meta {
-            color: var(--muted);
-            font-size: 0.85rem;
-            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-        }
-
-        .item p {
-            margin: 6px 0;
-        }
-
-        code {
-            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-            font-size: 0.88em;
-            background: var(--code-bg);
-            padding: 1px 4px;
-            border-radius: 3px;
-            white-space: nowrap;
-        }
-
-        details {
-            margin-top: 6px;
-            font-size: 0.86rem;
-        }
-
-        summary {
-            cursor: pointer;
-            color: var(--link);
-            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-            font-size: 0.83rem;
-        }
-
-        pre {
-            background: var(--code-bg);
-            border: 1px solid var(--border);
-            padding: 12px 14px;
-            overflow-x: auto;
-            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-            font-size: 0.8rem;
-            line-height: 1.5;
-            margin: 8px 0 0;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.93rem;
-        }
-
-        td {
-            padding: 6px 0;
-            vertical-align: top;
-        }
-
-        td.label {
-            width: 135px;
-            color: var(--muted);
-            padding-right: 12px;
-        }
-
-        footer {
-            margin-top: 48px;
-            padding-top: 16px;
-            border-top: 1px solid var(--border);
-            color: var(--muted);
-            font-size: 0.85rem;
-            display: flex;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        @media (max-width: 520px) {
-            body {
-                padding: 32px 16px 56px;
-            }
-
-            td,
-            td.label {
-                display: block;
-                width: auto;
-                padding: 2px 0;
-            }
-
-            tr {
-                display: block;
-                margin-bottom: 10px;
-            }
-        }
-    </style>
+    <title>Anish Airsang &mdash; Computer Science Undergraduate</title>
+    <meta name="description" content="Anish Airsang is a first-year Computer Science undergraduate at Alliance University focusing on C++, Java, Linux internals, and command-line systems tools.">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Anish Airsang</h1>
-        <div class="subtitle">B.Tech CSE Undergraduate &middot; Bengaluru, India</div>
-        <p>
-            First-year Computer Science and Engineering student at Alliance University. Building foundations in C++, Java, Linux internals, and data structures through small command-line projects and technical writing.
-        </p>
-        <nav class="links" aria-label="Profile links">
-            <a href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
-            <a href="https://github.com/AnishAirsang" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://www.linkedin.com/in/anishairsang/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="https://builder.aws.com/community/@anishairsang" target="_blank" rel="noopener noreferrer">AWS Builder</a>
-            <a href="https://me.developers.google.com/u/118329578500112399352" target="_blank" rel="noopener noreferrer">Google Developer</a>
-            <a href="mailto:airsanganish@gmail.com">Email</a>
-        </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container nav-inner">
+            <a class="nav-brand" href="#home">Anish Airsang</a>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#writing">Writing</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-btn" id="theme-toggle" type="button" aria-label="Toggle color theme">Theme</button>
+                <a class="nav-resume" href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            </div>
+        </div>
     </header>
 
-    <section>
-        <h2>Projects</h2>
+    <main id="main" class="container">
+        <section id="home" class="hero" style="border-top: none;">
+            <p class="hero-eyebrow">B.Tech CSE &middot; Alliance University &middot; Bengaluru, India</p>
+            <h1>Anish Airsang</h1>
+            <p class="hero-lead">
+                First-year Computer Science undergraduate building foundations in C++, Java, Linux internals, and data structures through small command-line tools and technical writing.
+            </p>
+            <div class="hero-links">
+                <a class="btn-primary" href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+                <a href="https://github.com/AnishAirsang" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/anishairsang/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:airsanganish@gmail.com">airsanganish@gmail.com</a>
+            </div>
+        </section>
 
-        <div class="item">
-            <div class="item-head">
-                <a class="item-title" href="https://github.com/AnishAirsang/host-inspector" target="_blank" rel="noopener noreferrer">host-inspector</a>
-                <span class="meta">v2.3 &middot; Active</span>
+        <section id="about">
+            <div class="section-heading">
+                <h2>About</h2>
             </div>
             <p>
-                Modular C++17 CLI for Linux host diagnostics. Reads load averages from <code>/proc/loadavg</code>, samples <code>/proc/stat</code> ticks over a 200ms delta for CPU usage, parses RAM metrics from <code>/proc/meminfo</code>, and computes uptime from <code>/proc/uptime</code>. Built with CMake (<code>-Wall -Wextra</code>), RAII file streams, and CodeQL CI.
+                I study Computer Science and Engineering at Alliance University (2026&ndash;2030). My focus right now is learning fundamentals properly: modern C++, Java, how Linux exposes system state through virtual filesystems like <code>/proc</code>, and core data structures and algorithms.
             </p>
-            <div class="meta">C++17, Linux /proc, CMake, GitHub Actions</div>
-            <details>
-                <summary>Sample output</summary>
-                <pre>$ ./build/host_inspector
+            <p>
+                I prefer building small, understandable tools with zero unnecessary dependencies and writing down how they work. Outside coursework, I am starting to learn Go and Git internals.
+            </p>
+        </section>
+
+        <section id="projects">
+            <div class="section-heading">
+                <h2>Projects</h2>
+                <a class="section-link" href="https://github.com/AnishAirsang" target="_blank" rel="noopener noreferrer">All repositories &rarr;</a>
+            </div>
+
+            <div class="project-list">
+                <article class="project">
+                    <div class="project-top">
+                        <a class="project-name" href="https://github.com/AnishAirsang/host-inspector" target="_blank" rel="noopener noreferrer">host-inspector</a>
+                        <span class="project-status">v2.3 &middot; Active</span>
+                    </div>
+                    <p class="project-summary">Modular C++17 command-line tool for reading live Linux host metrics directly from <code>/proc</code>.</p>
+                    <p class="project-problem">
+                        Avoids spawning external shell utilities by parsing <code>/proc/loadavg</code>, <code>/proc/stat</code> (200ms tick delta for CPU usage), <code>/proc/meminfo</code>, and <code>/proc/uptime</code> directly using RAII file streams. Built with CMake (<code>-Wall -Wextra</code>) and scanned with CodeQL CI.
+                    </p>
+                    <div class="project-meta">
+                        <span class="project-tech">C++17 &middot; Linux /proc &middot; CMake &middot; GitHub Actions</span>
+                        <div class="project-links">
+                            <a href="https://github.com/AnishAirsang/host-inspector" target="_blank" rel="noopener noreferrer">Source &rarr;</a>
+                        </div>
+                    </div>
+                    <details class="sample">
+                        <summary>View sample output</summary>
+                        <pre>$ ./build/host_inspector
 =======================================
      Linux Host Inspector (v2.3)
 =======================================
@@ -243,76 +95,129 @@
 [+] System Uptime:
 Total seconds: 75178.4s
 Formatted: 0d 20h 52m 58s</pre>
-            </details>
-        </div>
+                    </details>
+                </article>
 
-        <div class="item">
-            <div class="item-head">
-                <a class="item-title" href="https://github.com/AnishAirsang/dayfinder" target="_blank" rel="noopener noreferrer">dayfinder</a>
-                <span class="meta">Completed</span>
+                <article class="project">
+                    <div class="project-top">
+                        <a class="project-name" href="https://github.com/AnishAirsang/dayfinder" target="_blank" rel="noopener noreferrer">dayfinder</a>
+                        <span class="project-status">Completed</span>
+                    </div>
+                    <p class="project-summary">Lightweight C++ command-line utility that calculates the weekday for any Gregorian calendar date.</p>
+                    <p class="project-problem">
+                        Implements modulo-7 calendar arithmetic, century/month offsets, and leap-year adjustments from scratch with no external libraries or built-in date APIs.
+                    </p>
+                    <div class="project-meta">
+                        <span class="project-tech">C++ &middot; Algorithms</span>
+                        <div class="project-links">
+                            <a href="https://github.com/AnishAirsang/dayfinder" target="_blank" rel="noopener noreferrer">Source &rarr;</a>
+                            <a href="dayfinder-article.pdf" target="_blank" rel="noopener noreferrer">Article (PDF) &rarr;</a>
+                        </div>
+                    </div>
+                </article>
             </div>
-            <p>
-                Lightweight C++ CLI that calculates the weekday for any Gregorian calendar date using modulo-7 arithmetic.
-                <a href="dayfinder-article.pdf" target="_blank" rel="noopener noreferrer">Read article (PDF)</a>.
-            </p>
-            <div class="meta">C++, Algorithms</div>
-        </div>
-    </section>
+        </section>
 
-    <section>
-        <h2>Skills</h2>
-        <table>
-            <tr>
-                <td class="label">Languages</td>
-                <td>C++ (C++17), Java, Python, Bash, Go (learning)</td>
-            </tr>
-            <tr>
-                <td class="label">Systems &amp; OS</td>
-                <td>Linux (Ubuntu/Debian), <code>/proc</code> virtual filesystem, RAII file I/O</td>
-            </tr>
-            <tr>
-                <td class="label">Tools</td>
-                <td>Git, GitHub, GitHub Actions (CodeQL), CMake, GCC/Clang, GDB</td>
-            </tr>
-            <tr>
-                <td class="label">Cloud (Basics)</td>
-                <td>Google Cloud Platform (Cloud Functions)</td>
-            </tr>
-        </table>
-    </section>
-
-    <section>
-        <h2>Education</h2>
-        <div class="item">
-            <div class="item-head">
-                <span class="item-title">Alliance University</span>
-                <span class="meta">2026 &ndash; 2030</span>
+        <section id="skills">
+            <div class="section-heading">
+                <h2>Technical Skills</h2>
             </div>
-            <p>B.Tech in Computer Science and Engineering, Bengaluru, Karnataka. First-year coursework covering C++, Java, Linux fundamentals, and data structures.</p>
-        </div>
-    </section>
+            <table class="skills-grid">
+                <tr>
+                    <td class="skill-cat">Languages</td>
+                    <td class="skill-val">C++ (C++17), Java, Python, Bash, Go (learning)</td>
+                </tr>
+                <tr>
+                    <td class="skill-cat">Systems &amp; OS</td>
+                    <td class="skill-val">Linux (Ubuntu/Debian), <code>/proc</code> virtual filesystem, RAII file I/O</td>
+                </tr>
+                <tr>
+                    <td class="skill-cat">Developer Tools</td>
+                    <td class="skill-val">Git, GitHub, GitHub Actions (CodeQL), CMake, GCC/Clang, GDB</td>
+                </tr>
+                <tr>
+                    <td class="skill-cat">Cloud (Basics)</td>
+                    <td class="skill-val">Google Cloud Platform (Cloud Functions)</td>
+                </tr>
+            </table>
+        </section>
 
-    <section>
-        <h2>Writing</h2>
-        <div class="item">
-            <div class="item-head">
-                <a class="item-title" href="dayfinder-article.pdf" target="_blank" rel="noopener noreferrer">Building DayFinder: Finding Any Day of the Week in C++</a>
-                <span class="meta">Dec 2026</span>
+        <section id="education">
+            <div class="section-heading">
+                <h2>Education</h2>
             </div>
-            <p>Walkthrough on AWS Builder Center covering modulo-7 calendar math, leap-year rules, and month parsing in C++.</p>
-        </div>
-        <div class="item">
-            <div class="item-head">
-                <span class="item-title">Published Author &mdash; 3 Fantasy Novels</span>
-                <span class="meta">2021 &ndash; Present</span>
+            <div class="entry-list">
+                <article>
+                    <div class="entry-head">
+                        <span class="entry-title">Alliance University</span>
+                        <span class="entry-date">Aug 2026 &ndash; May 2030</span>
+                    </div>
+                    <p class="entry-sub">B.Tech in Computer Science and Engineering &middot; Bengaluru, Karnataka</p>
+                    <p>First-year coursework covering Java, engineering mathematics, chemistry, biology, and core computing fundamentals.</p>
+                </article>
+                <article>
+                    <div class="entry-head">
+                        <span class="entry-title">Medha Science PU College</span>
+                        <span class="entry-date">2026</span>
+                    </div>
+                    <p class="entry-sub">Class XII (Karnataka State Board) &middot; Hubli, Karnataka &middot; 90.00%</p>
+                </article>
+                <article>
+                    <div class="entry-head">
+                        <span class="entry-title">St. Antony&rsquo;s Public School</span>
+                        <span class="entry-date">2024</span>
+                    </div>
+                    <p class="entry-sub">Class X (CBSE) &middot; Hubli, Karnataka &middot; 94.60%</p>
+                </article>
             </div>
-            <p>Self-published <em>World of Griffins</em>, <em>Mythical Lands</em>, and <em>Mythical Realms: The Complete Saga</em> (75+ copies sold via Amazon and Notion Press).</p>
-        </div>
-    </section>
+        </section>
 
-    <footer>
-        <span>&copy; 2026 Anish Airsang</span>
-        <a href="mailto:airsanganish@gmail.com">airsanganish@gmail.com</a>
+        <section id="writing">
+            <div class="section-heading">
+                <h2>Writing &amp; Publications</h2>
+            </div>
+            <div class="entry-list">
+                <article>
+                    <div class="entry-head">
+                        <a class="entry-title" href="dayfinder-article.pdf" target="_blank" rel="noopener noreferrer">Building DayFinder: Finding Any Day of the Week in C++</a>
+                        <span class="entry-date">Dec 2026</span>
+                    </div>
+                    <p class="entry-sub">AWS Builder Center &middot; Technical walkthrough</p>
+                    <p>Explains modulo-7 calendar math, Gregorian leap-year rules, and numeric/text month parsing in C++.</p>
+                </article>
+                <article>
+                    <div class="entry-head">
+                        <span class="entry-title">Published Author &mdash; 3 Fantasy Novels</span>
+                        <span class="entry-date">2021 &ndash; Present</span>
+                    </div>
+                    <p>Independently authored and published <em>World of Griffins</em> (2021), <em>Mythical Lands</em> (2023), and <em>Mythical Realms: The Complete Saga</em> (2024) across Amazon and Notion Press with 75+ copies sold.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="section-heading">
+                <h2>Contact</h2>
+            </div>
+            <p>The easiest way to reach me is by email or LinkedIn.</p>
+            <div class="contact-links">
+                <a href="mailto:airsanganish@gmail.com">airsanganish@gmail.com</a>
+                <a href="https://github.com/AnishAirsang" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/anishairsang/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://builder.aws.com/community/@anishairsang" target="_blank" rel="noopener noreferrer">AWS Builder</a>
+                <a href="https://me.developers.google.com/u/118329578500112399352" target="_blank" rel="noopener noreferrer">Google Developer</a>
+                <a href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span>&copy; 2026 Anish Airsang</span>
+            <span>Bengaluru, India</span>
+        </div>
     </footer>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
