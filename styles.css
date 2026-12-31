@@ -532,22 +532,28 @@ details.sample pre {
 }
 
 .badges-section {
-    padding: 0 0 32px;
+    padding: 0 0 28px;
     border-top: none;
 }
 
-.badges-section h2,
+.badges-section .section-heading {
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
 .coursework-subheading {
+    margin-top: 8px;
     margin-bottom: 14px;
     padding-bottom: 8px;
     border-bottom: 1px solid var(--border);
 }
 
-.badges-grid {
-    display: grid;
-    grid-template-columns: 240px minmax(0, 1fr);
-    gap: 24px 36px;
-    align-items: start;
+.other-badges-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 6px;
 }
 
 .badge-card {
@@ -556,6 +562,7 @@ details.sample pre {
     align-items: center;
     text-align: center;
     gap: 10px;
+    width: 220px;
     padding: 16px;
     border: 1px solid var(--border);
     border-radius: var(--radius);
@@ -589,19 +596,6 @@ details.sample pre {
 .badge-card-meta {
     font-size: 0.81rem;
     color: var(--text-muted);
-}
-
-.badge-list-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 6px 12px;
-    margin-bottom: 6px;
-}
-
-.coursework-subheading {
-    margin-top: 4px;
 }
 
 .coursework-page {
@@ -736,11 +730,6 @@ details.sample pre {
     .course-grid {
         grid-template-columns: 1fr;
         gap: 24px;
-    }
-
-    .badges-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
     }
 
     .sidebar {
