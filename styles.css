@@ -527,16 +527,7 @@ details.sample pre {
 
 /* Coursework page */
 .edu-more {
-    margin-top: 16px;
-    font-size: 0.86rem;
-}
-
-.edu-more a {
-    color: var(--text-secondary);
-}
-
-.edu-more a:hover {
-    color: var(--text);
+    margin-top: 18px;
 }
 
 .coursework-page {
