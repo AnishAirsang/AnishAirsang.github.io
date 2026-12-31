@@ -54,23 +54,55 @@
             <section id="open-source">
                 <div class="section-heading">
                     <h2>Open Source Contributions</h2>
-                    <a class="section-link" href="https://github.com/meshery/meshery/pulls/AnishAirsang" target="_blank" rel="noopener noreferrer">Meshery PRs &rarr;</a>
+                    <a class="section-link" href="https://github.com/meshery/meshery/pulls/AnishAirsang" target="_blank" rel="noopener noreferrer">All Meshery PRs &rarr;</a>
                 </div>
-                <div class="entry-list">
-                    <article>
-                        <div class="entry-head">
-                            <a class="entry-title" href="https://github.com/meshery/meshery" target="_blank" rel="noopener noreferrer">Meshery (CNCF) &mdash; <code>mesheryctl</code></a>
-                            <span class="entry-date">Dec 2026 &middot; In Review</span>
+                <div class="pr-list">
+                    <article class="pr-card">
+                        <div class="pr-head">
+                            <div class="pr-title-row">
+                                <a class="pr-link" href="https://github.com/meshery/meshery/pull/27694" target="_blank" rel="noopener noreferrer">meshery/meshery#27694</a>
+                                <span class="pr-status">In Review</span>
+                            </div>
+                            <span class="entry-date">Dec 2026</span>
                         </div>
-                        <p class="entry-sub">Go &middot; <code>httpmock</code> &middot; CLI error handling</p>
-                        <ul class="bullets">
-                            <li>
-                                Fixed misleading &ldquo;network error&rdquo; messages in <code>mesheryctl design delete</code> by returning the underlying structured HTTP error, with <code>httpmock</code> regression tests (<a href="https://github.com/meshery/meshery/issues/27693" target="_blank" rel="noopener noreferrer">issue #27693</a>, <a href="https://github.com/meshery/meshery/pull/27694" target="_blank" rel="noopener noreferrer">PR #27694</a>, in review).
-                            </li>
-                            <li>
-                                Extended the fix to <code>design import</code> and <code>filter list</code>, with tests verifying MeshKit error codes, server messages, and HTTP call counts (<a href="https://github.com/meshery/meshery/pull/27701" target="_blank" rel="noopener noreferrer">PR #27701</a>, in review).
-                            </li>
-                        </ul>
+                        <dl class="pr-details">
+                            <div>
+                                <dt>Problem</dt>
+                                <dd><code>mesheryctl design delete</code> wrapped HTTP errors in misleading &ldquo;network error&rdquo; messages (<a href="https://github.com/meshery/meshery/issues/27693" target="_blank" rel="noopener noreferrer">issue #27693</a>); changed to return the real structured HTTP error.</dd>
+                            </div>
+                            <div>
+                                <dt>Tests</dt>
+                                <dd>Added <code>httpmock</code> regression tests covering error propagation.</dd>
+                            </div>
+                        </dl>
+                        <div class="pr-footer">
+                            <span class="project-tech">Go &middot; httpmock &middot; mesheryctl</span>
+                            <a class="pr-cta" href="https://github.com/meshery/meshery/pull/27694" target="_blank" rel="noopener noreferrer">View PR #27694 &rarr;</a>
+                        </div>
+                    </article>
+
+                    <article class="pr-card">
+                        <div class="pr-head">
+                            <div class="pr-title-row">
+                                <a class="pr-link" href="https://github.com/meshery/meshery/pull/27701" target="_blank" rel="noopener noreferrer">meshery/meshery#27701</a>
+                                <span class="pr-status">In Review</span>
+                            </div>
+                            <span class="entry-date">Dec 2026</span>
+                        </div>
+                        <dl class="pr-details">
+                            <div>
+                                <dt>Problem</dt>
+                                <dd>Extended the same structured HTTP error fix to <code>design import</code> and <code>filter list</code>.</dd>
+                            </div>
+                            <div>
+                                <dt>Tests</dt>
+                                <dd>Added regression tests verifying MeshKit error codes, server messages, and HTTP call counts.</dd>
+                            </div>
+                        </dl>
+                        <div class="pr-footer">
+                            <span class="project-tech">Go &middot; httpmock &middot; mesheryctl</span>
+                            <a class="pr-cta" href="https://github.com/meshery/meshery/pull/27701" target="_blank" rel="noopener noreferrer">View PR #27701 &rarr;</a>
+                        </div>
                     </article>
                 </div>
             </section>
@@ -82,22 +114,46 @@
                 </div>
 
                 <div class="project-list">
-                    <article class="project">
+                    <article class="project project-featured">
                         <div class="project-top">
                             <a class="project-name" href="https://github.com/AnishAirsang/host-inspector" target="_blank" rel="noopener noreferrer">Host Inspector</a>
                             <span class="project-status">Oct 2026 &middot; v2.3</span>
                         </div>
-                        <p class="project-tech">C++17 &middot; Linux &middot; CMake &middot; GitHub Actions</p>
+                        <p class="project-tech">C++17 &middot; Linux /proc &middot; CMake &middot; GitHub Actions (CodeQL, Dependabot)</p>
                         <ul class="bullets">
-                            <li>Built a dependency-free Linux telemetry CLI that reads CPU, load, memory, and uptime data directly from <code>/proc</code>, without spawning shell subprocesses.</li>
-                            <li>Computed CPU utilization from two <code>/proc/stat</code> snapshots taken 200&nbsp;ms apart, organized into 4 modular RAII collectors.</li>
-                            <li>Set up CMake builds with <code>-Wall -Wextra</code>, CodeQL scanning, and Dependabot.</li>
+                            <li>Reads CPU, load, memory, and uptime directly from <code>/proc</code>&mdash;no external shell subprocesses.</li>
+                            <li>Computes CPU utilization from two <code>/proc/stat</code> snapshots taken 200&nbsp;ms apart, organized into 4 modular RAII collectors.</li>
+                            <li>Built with CMake (<code>-Wall -Wextra</code>), automated CodeQL security scanning, and Dependabot.</li>
                         </ul>
+
+                        <div class="arch-diagram" aria-label="Host Inspector architecture diagram">
+                            <div class="arch-col">
+                                <span class="arch-label">Linux /proc</span>
+                                <div class="arch-node">/proc/stat</div>
+                                <div class="arch-node">/proc/loadavg</div>
+                                <div class="arch-node">/proc/meminfo</div>
+                                <div class="arch-node">/proc/uptime</div>
+                            </div>
+                            <div class="arch-arrow" aria-hidden="true">&rarr;</div>
+                            <div class="arch-col arch-col-mid">
+                                <span class="arch-label">4 RAII Collectors</span>
+                                <div class="arch-node">CPU Collector <small>200ms delta</small></div>
+                                <div class="arch-node">CPU Info / Load</div>
+                                <div class="arch-node">Memory Collector</div>
+                                <div class="arch-node">Uptime Collector</div>
+                            </div>
+                            <div class="arch-arrow" aria-hidden="true">&rarr;</div>
+                            <div class="arch-col arch-col-out">
+                                <span class="arch-label">CLI Output</span>
+                                <div class="arch-node arch-node-accent">host_inspector<small>zero subprocesses</small></div>
+                            </div>
+                        </div>
+
                         <div class="project-links">
                             <a href="https://github.com/AnishAirsang/host-inspector" target="_blank" rel="noopener noreferrer">Source &rarr;</a>
                         </div>
-                        <details class="sample">
-                            <summary>View sample output</summary>
+                        <div class="terminal-box">
+                            <div class="terminal-bar">terminal &mdash; ./build/host_inspector</div>
                             <pre>$ ./build/host_inspector
 =======================================
      Linux Host Inspector (v2.3)
@@ -114,7 +170,7 @@
 [+] System Uptime:
 Total seconds: 75178.4s
 Formatted: 0d 20h 52m 58s</pre>
-                        </details>
+                        </div>
                     </article>
 
                     <article class="project">
