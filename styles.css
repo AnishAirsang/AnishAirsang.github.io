@@ -525,6 +525,125 @@ details.sample pre {
     margin: 0;
 }
 
+/* Coursework page */
+.edu-more {
+    margin-top: 16px;
+    font-size: 0.86rem;
+}
+
+.edu-more a {
+    color: var(--text-secondary);
+}
+
+.edu-more a:hover {
+    color: var(--text);
+}
+
+.coursework-page {
+    padding-top: 40px;
+    padding-bottom: 56px;
+}
+
+.page-head {
+    margin-bottom: 32px;
+}
+
+.back-link {
+    display: inline-block;
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+}
+
+.back-link:hover {
+    color: var(--text);
+}
+
+.page-head h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.2;
+    margin: 0 0 6px;
+}
+
+.page-sub {
+    font-size: 0.94rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 48px;
+    align-items: start;
+}
+
+.course-group {
+    padding: 0;
+    border-top: none;
+}
+
+.course-group h2 {
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.course-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.course-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.course-row:last-child {
+    border-bottom: none;
+}
+
+.course-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.course-title {
+    font-size: 0.93rem;
+    font-weight: 500;
+    color: var(--text);
+    line-height: 1.35;
+}
+
+.course-provider {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+.course-link {
+    font-size: 0.82rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.course-link[aria-disabled="true"] {
+    color: var(--text-muted);
+    cursor: default;
+}
+
+.course-link[aria-disabled="true"]:hover {
+    text-decoration: none;
+}
+
 /* Footer */
 .site-footer {
     border-top: 1px solid var(--border);
@@ -547,6 +666,11 @@ details.sample pre {
         grid-template-columns: 1fr;
         gap: 32px;
         padding-top: 32px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
     }
 
     .sidebar {
