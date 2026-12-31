@@ -528,16 +528,7 @@ details.sample pre {
 
 /* Coursework page */
 .more-credentials {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 10px 14px;
-    margin-top: 22px;
-}
-
-.more-credentials-note {
-    font-size: 0.86rem;
-    color: var(--text-muted);
+    margin-top: 8px;
 }
 
 .badges-section {
