@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anish Airsang &mdash; Computer Science Undergraduate</title>
-    <meta name="description" content="Anish Airsang is a first-year Computer Science undergraduate at Alliance University focusing on C++, Java, Linux internals, and command-line systems tools.">
+    <meta name="description" content="Anish Airsang is a first-year Computer Science undergraduate at Alliance University building systems tools in C++ and Go and contributing to CNCF open source.">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,7 +14,7 @@
         <div class="container nav-inner">
             <a class="nav-brand" href="#home">Anish Airsang</a>
             <nav class="nav-links" aria-label="Primary">
-                <a href="#about">About</a>
+                <a href="#open-source">Open Source</a>
                 <a href="#projects">Projects</a>
                 <a href="#skills">Skills</a>
                 <a href="#education">Education</a>
@@ -29,30 +29,37 @@
     </header>
 
     <main id="main" class="container">
-        <section id="home" class="hero" style="border-top: none;">
-            <p class="hero-eyebrow">B.Tech CSE &middot; Alliance University &middot; Bengaluru, India</p>
+        <section id="home" class="hero">
+            <p class="hero-eyebrow">B.Tech CSE &middot; Alliance University &middot; Bengaluru</p>
             <h1>Anish Airsang</h1>
             <p class="hero-lead">
-                First-year Computer Science undergraduate building foundations in C++, Java, Linux internals, and data structures through small command-line tools and technical writing.
+                First-year CS undergraduate building systems tools in C++ and Go, contributing to CNCF open source, and learning Linux internals.
             </p>
             <div class="hero-links">
-                <a class="btn-primary" href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+                <a class="btn-primary" href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
                 <a href="https://github.com/AnishAirsang" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/anishairsang/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="mailto:airsanganish@gmail.com">airsanganish@gmail.com</a>
             </div>
         </section>
 
-        <section id="about">
+        <section id="open-source">
             <div class="section-heading">
-                <h2>About</h2>
+                <h2>Open Source</h2>
+                <a class="section-link" href="https://github.com/meshery/meshery/pulls/AnishAirsang" target="_blank" rel="noopener noreferrer">Meshery PRs &rarr;</a>
             </div>
-            <p>
-                I study Computer Science and Engineering at Alliance University (2026&ndash;2030). My focus right now is learning fundamentals properly: modern C++, Java, how Linux exposes system state through virtual filesystems like <code>/proc</code>, and core data structures and algorithms.
-            </p>
-            <p>
-                I prefer building small, understandable tools with zero unnecessary dependencies and writing down how they work. Outside coursework, I am starting to learn Go and Git internals.
-            </p>
+            <div class="entry-list">
+                <article>
+                    <div class="entry-head">
+                        <a class="entry-title" href="https://github.com/meshery/meshery" target="_blank" rel="noopener noreferrer">Meshery (CNCF) &mdash; <code>mesheryctl</code></a>
+                        <span class="entry-date">Dec 2026 &middot; In Review</span>
+                    </div>
+                    <p class="entry-sub">Go &middot; CLI error handling &amp; <code>httpmock</code> tests</p>
+                    <p>
+                        Fixed misleading network errors in <code>mesheryctl</code> so users see the real HTTP error; 2 PRs with regression tests (<a href="https://github.com/meshery/meshery/pull/27694" target="_blank" rel="noopener noreferrer">#27694</a>, <a href="https://github.com/meshery/meshery/pull/27701" target="_blank" rel="noopener noreferrer">#27701</a>) for issue <a href="https://github.com/meshery/meshery/issues/27693" target="_blank" rel="noopener noreferrer">#27693</a>.
+                    </p>
+                </article>
+            </div>
         </section>
 
         <section id="projects">
@@ -67,9 +74,9 @@
                         <a class="project-name" href="https://github.com/AnishAirsang/host-inspector" target="_blank" rel="noopener noreferrer">host-inspector</a>
                         <span class="project-status">v2.3 &middot; Active</span>
                     </div>
-                    <p class="project-summary">Modular C++17 command-line tool for reading live Linux host metrics directly from <code>/proc</code>.</p>
+                    <p class="project-summary">C++17 CLI that reads live Linux CPU, memory, and uptime metrics directly from <code>/proc</code>.</p>
                     <p class="project-problem">
-                        Avoids spawning external shell utilities by parsing <code>/proc/loadavg</code>, <code>/proc/stat</code> (200ms tick delta for CPU usage), <code>/proc/meminfo</code>, and <code>/proc/uptime</code> directly using RAII file streams. Built with CMake (<code>-Wall -Wextra</code>) and scanned with CodeQL CI.
+                        Parses <code>/proc/loadavg</code>, <code>/proc/stat</code> (200ms delta), <code>/proc/meminfo</code>, and <code>/proc/uptime</code> with RAII file streams&mdash;no external shell calls. Built with CMake (<code>-Wall -Wextra</code>) and checked by CodeQL CI.
                     </p>
                     <div class="project-meta">
                         <span class="project-tech">C++17 &middot; Linux /proc &middot; CMake &middot; GitHub Actions</span>
@@ -103,9 +110,9 @@ Formatted: 0d 20h 52m 58s</pre>
                         <a class="project-name" href="https://github.com/AnishAirsang/pingcheck" target="_blank" rel="noopener noreferrer">pingcheck</a>
                         <span class="project-status">v0.1 &middot; Active</span>
                     </div>
-                    <p class="project-summary">Lightweight Go CLI tool that checks HTTP endpoint availability, status codes, and response latency.</p>
+                    <p class="project-summary">Go CLI that checks HTTP endpoint availability, status codes, and response latency.</p>
                     <p class="project-problem">
-                        Uses a custom <code>http.Client</code> with a 3-second timeout to prevent hanging requests, early-return error handling for DNS/connection failures, and <code>defer resp.Body.Close()</code> to avoid leaking sockets. Planned next: concurrent checks with goroutines and <code>sync.WaitGroup</code>.
+                        Uses a custom <code>http.Client</code> (5s timeout), drains response bodies with <code>io.Copy(io.Discard, resp.Body)</code>, and closes them with <code>defer</code> to avoid leaked connections. Next: concurrent checks with goroutines and <code>sync.WaitGroup</code>.
                     </p>
                     <div class="project-meta">
                         <span class="project-tech">Go &middot; net/http &middot; CLI</span>
@@ -113,6 +120,15 @@ Formatted: 0d 20h 52m 58s</pre>
                             <a href="https://github.com/AnishAirsang/pingcheck" target="_blank" rel="noopener noreferrer">Source &rarr;</a>
                         </div>
                     </div>
+                    <details class="sample">
+                        <summary>View sample output</summary>
+                        <pre>$ go run .
+UP 200 182.4ms https://google.com
+DOWN 404 310.1ms https://httpbin.org/status/404
+DOWN https://this-domain-definitely-does-not-exist-123456.com - Get "https://this-domain-definitely-does-not-exist-123456.com": ...
+
+Total time: 6.42s</pre>
+                    </details>
                 </article>
 
                 <article class="project">
@@ -120,9 +136,9 @@ Formatted: 0d 20h 52m 58s</pre>
                         <a class="project-name" href="https://github.com/AnishAirsang/dayfinder" target="_blank" rel="noopener noreferrer">dayfinder</a>
                         <span class="project-status">Completed</span>
                     </div>
-                    <p class="project-summary">Lightweight C++ command-line utility that calculates the weekday for any Gregorian calendar date.</p>
+                    <p class="project-summary">C++ CLI that calculates the weekday for any Gregorian date from scratch.</p>
                     <p class="project-problem">
-                        Implements modulo-7 calendar arithmetic, century/month offsets, and leap-year adjustments from scratch with no external libraries or built-in date APIs.
+                        Implements modulo-7 calendar arithmetic, century/month offsets, and leap-year rules with no external libraries or date APIs.
                     </p>
                     <div class="project-meta">
                         <span class="project-tech">C++ &middot; Algorithms</span>
@@ -135,45 +151,22 @@ Formatted: 0d 20h 52m 58s</pre>
             </div>
         </section>
 
-        <section id="open-source">
-            <div class="section-heading">
-                <h2>Open Source</h2>
-                <a class="section-link" href="https://github.com/meshery/meshery/pulls/AnishAirsang" target="_blank" rel="noopener noreferrer">Meshery PRs &rarr;</a>
-            </div>
-            <div class="entry-list">
-                <article>
-                    <div class="entry-head">
-                        <a class="entry-title" href="https://github.com/meshery/meshery" target="_blank" rel="noopener noreferrer">Meshery (CNCF) &mdash; <code>mesheryctl</code></a>
-                        <span class="entry-date">Dec 2026 &middot; In Review</span>
-                    </div>
-                    <p class="entry-sub">Go &middot; CLI error handling &amp; <code>httpmock</code> unit tests</p>
-                    <p>
-                        Opened issue <a href="https://github.com/meshery/meshery/issues/27693" target="_blank" rel="noopener noreferrer">#27693</a> and submitted pull requests <a href="https://github.com/meshery/meshery/pull/27694" target="_blank" rel="noopener noreferrer">#27694</a> (<code>design delete</code>) and <a href="https://github.com/meshery/meshery/pull/27701" target="_blank" rel="noopener noreferrer">#27701</a> (<code>design import</code>, <code>filter list</code>) so <code>utils.MakeRequest</code> HTTP errors are returned directly instead of being wrapped in a misleading network-failure message, backed by regression tests asserting error codes and request counts.
-                    </p>
-                </article>
-            </div>
-        </section>
-
         <section id="skills">
             <div class="section-heading">
-                <h2>Technical Skills</h2>
+                <h2>Skills</h2>
             </div>
             <table class="skills-grid">
                 <tr>
                     <td class="skill-cat">Languages</td>
-                    <td class="skill-val">C++ (C++17), Java, Python, Bash, Go (learning)</td>
+                    <td class="skill-val">C++ (C++17), Go, Java</td>
                 </tr>
                 <tr>
-                    <td class="skill-cat">Systems &amp; OS</td>
+                    <td class="skill-cat">Systems</td>
                     <td class="skill-val">Linux (Ubuntu/Debian), <code>/proc</code> virtual filesystem, RAII file I/O</td>
                 </tr>
                 <tr>
-                    <td class="skill-cat">Developer Tools</td>
-                    <td class="skill-val">Git, GitHub, GitHub Actions (CodeQL), CMake, GCC/Clang, GDB</td>
-                </tr>
-                <tr>
-                    <td class="skill-cat">Cloud (Basics)</td>
-                    <td class="skill-val">Google Cloud Platform (Cloud Functions)</td>
+                    <td class="skill-cat">Tools</td>
+                    <td class="skill-val">Git, GitHub, GitHub Actions (CodeQL), CMake, GCC/Clang</td>
                 </tr>
             </table>
         </section>
@@ -186,24 +179,24 @@ Formatted: 0d 20h 52m 58s</pre>
                 <article>
                     <div class="entry-head">
                         <span class="entry-title">Alliance University</span>
-                        <span class="entry-date">Aug 2026 &ndash; May 2030</span>
+                        <span class="entry-date">2026 &ndash; 2030</span>
                     </div>
-                    <p class="entry-sub">B.Tech in Computer Science and Engineering &middot; Bengaluru, Karnataka</p>
-                    <p>First-year coursework covering Java, engineering mathematics, chemistry, biology, and core computing fundamentals.</p>
+                    <p class="entry-sub">B.Tech in Computer Science and Engineering &middot; Bengaluru</p>
+                    <p>Coursework: Java, engineering mathematics, and core computing fundamentals.</p>
                 </article>
                 <article>
                     <div class="entry-head">
                         <span class="entry-title">Medha Science PU College</span>
                         <span class="entry-date">2026</span>
                     </div>
-                    <p class="entry-sub">Class XII (Karnataka State Board) &middot; Hubli, Karnataka &middot; 90.00%</p>
+                    <p class="entry-sub">Class XII (Karnataka State Board) &middot; 90.00%</p>
                 </article>
                 <article>
                     <div class="entry-head">
                         <span class="entry-title">St. Antony&rsquo;s Public School</span>
                         <span class="entry-date">2024</span>
                     </div>
-                    <p class="entry-sub">Class X (CBSE) &middot; Hubli, Karnataka &middot; 94.60%</p>
+                    <p class="entry-sub">Class X (CBSE) &middot; 94.60%</p>
                 </article>
             </div>
         </section>
@@ -218,15 +211,15 @@ Formatted: 0d 20h 52m 58s</pre>
                         <a class="entry-title" href="dayfinder-article.pdf" target="_blank" rel="noopener noreferrer">Building DayFinder: Finding Any Day of the Week in C++</a>
                         <span class="entry-date">Dec 2026</span>
                     </div>
-                    <p class="entry-sub">AWS Builder Center &middot; Technical walkthrough</p>
-                    <p>Explains modulo-7 calendar math, Gregorian leap-year rules, and numeric/text month parsing in C++.</p>
+                    <p class="entry-sub">Technical walkthrough &middot; Hosted PDF</p>
+                    <p>Explains modulo-7 calendar math, Gregorian leap-year rules, and date parsing in C++.</p>
                 </article>
                 <article>
                     <div class="entry-head">
                         <span class="entry-title">Published Author &mdash; 3 Fantasy Novels</span>
-                        <span class="entry-date">2021 &ndash; Present</span>
+                        <span class="entry-date">2021 &ndash; 2024</span>
                     </div>
-                    <p>Independently authored and published <em>World of Griffins</em> (2021), <em>Mythical Lands</em> (2023), and <em>Mythical Realms: The Complete Saga</em> (2024) across Amazon and Notion Press with 75+ copies sold.</p>
+                    <p>Independently published <em>World of Griffins</em> (2021), <em>Mythical Lands</em> (2023), and <em>Mythical Realms: The Complete Saga</em> (2024) on Amazon and Notion Press (75+ copies sold).</p>
                 </article>
             </div>
         </section>
