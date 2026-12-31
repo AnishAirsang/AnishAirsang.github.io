@@ -897,6 +897,68 @@ details.sample pre {
     text-decoration: none;
 }
 
+/* Roadmap unlock */
+.unlock-panel {
+    padding: 0;
+    border-top: none;
+    max-width: 440px;
+}
+
+.unlock-form {
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-subtle);
+}
+
+.unlock-label {
+    display: block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+}
+
+.unlock-row {
+    display: flex;
+    gap: 8px;
+}
+
+.unlock-input {
+    flex: 1;
+    min-width: 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9rem;
+    padding: 7px 10px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    background: var(--bg);
+    color: var(--text);
+}
+
+.unlock-btn {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.unlock-error {
+    margin: 10px 0 0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.8rem;
+    color: #ef4444;
+}
+
+.footer-subtle {
+    color: var(--text-muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.8rem;
+}
+
+.footer-subtle:hover {
+    color: var(--text);
+}
+
 /* Footer */
 .site-footer {
     border-top: 1px solid var(--border);
