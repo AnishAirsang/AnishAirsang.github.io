@@ -51,9 +51,9 @@
     --accent-fg: #0b0d10;
     --link: #7cb3ff;
     --code-bg: #161b22;
-    --merged-fg: #4ade80;
-    --merged-bg: rgba(34, 197, 94, 0.12);
-    --merged-border: rgba(74, 222, 128, 0.35);
+    --merged-fg: #d2a8ff;
+    --merged-bg: rgba(163, 113, 247, 0.14);
+    --merged-border: rgba(163, 113, 247, 0.4);
 }
 
 *,
